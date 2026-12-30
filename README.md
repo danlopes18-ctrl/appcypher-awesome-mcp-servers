@@ -235,6 +235,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://framerusercontent.com/images/0Bw7GwbNXUBxOAp9pyM0VPOlphg.png" height="14" /> [Skyvern](https://github.com/Skyvern-AI/skyvern/tree/main/integrations/mcp) - MCP to let Claude or your own LLM control your browser
 - <img src="https://searx.space/favicon.png" height="14" /> [Ihor-Sokoliuk/MCP-SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - A Model Context Protocol Server for [SearXNG](https://docs.searxng.org)
 - <img src="https://pragmar.com/media/static/images/mcp-server-webcrawl/favicon.png" height="14" /> [mcp-server-webcrawl](https://github.com/pragmar/mcp-server-webcrawl) - Advanced search and retrieval for web crawler data. Supports WARC, wget, Katana, SiteOne, and InterroBot crawlers.
+- <img src="https://raw.githubusercontent.com/danlopes18-ctrl/edge-web-intel-api/main/logo_500x500.png" height="14" /> [Edge Web Intelligence](https://github.com/danlopes18-ctrl/edge-web-intel-api) - Zero-browser, SSRF-shielded Cloudflare Workers & Node.js 22 Streamable HTTP MCP server with 7 web intelligence tools (AI agent readiness, 4-tier cascade BM25 search, LLM Markdown, tech/security audit, GitHub org velocity, RSS feeds & B2B contacts).
 
 <br />
 
